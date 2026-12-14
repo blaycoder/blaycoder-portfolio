@@ -62,7 +62,7 @@ export function getProjectLinks(project) {
       links.push({
         type: type === "github" || type === "npm" ? type : "live",
         url,
-        label: `${project.name} — ${label}`,
+        label: `${project.name} - ${label}`,
       });
     }
   }

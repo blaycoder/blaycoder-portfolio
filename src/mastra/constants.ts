@@ -1,12 +1,12 @@
 export const VECTOR_STORE_NAME = "libSqlVector";
 export const PORTFOLIO_INDEX = "portfolio_knowledge";
 
-/** Chat model — Groq free tier works when OpenAI quota is exhausted. */
+/** Chat model - Groq free tier works when OpenAI quota is exhausted. */
 export const CHAT_MODEL =
   process.env.MODEL || "groq/openai/gpt-oss-120b";
 
 /**
- * Embedding model for RAG. Groq has no embeddings API — use Google (free tier)
+ * Embedding model for RAG. Groq has no embeddings API - use Google (free tier)
  * or OpenAI when available. Structured tools work without embeddings.
  */
 export const EMBEDDING_MODEL =

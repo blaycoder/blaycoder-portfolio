@@ -95,7 +95,7 @@ export const caseStudies = [
       },
       {
         src: "/case-studies/aki-solutions/before-project-detail.png",
-        caption: "Previous project detail page layout — used as reference when restructuring project storytelling.",
+        caption: "Previous project detail page layout - used as reference when restructuring project storytelling.",
       },
       {
         src: "/case-studies/aki-solutions/before-testimonials.png",
@@ -111,7 +111,7 @@ export const caseStudies = [
     slug: "eschool-ng",
     projectId: "eschool-ng",
     title: "eSchool.ng",
-    tagline: "School Management Platform — Product Development & UX",
+    tagline: "School Management Platform - Product Development & UX",
     badge: BADGE,
     role: "Role: Frontend / Full-stack contribution",
     heroImage: "/case-studies/eschool-ng/after-homepage-hero.png",
@@ -196,7 +196,7 @@ export const caseStudies = [
     gallery: [
       {
         src: "/case-studies/eschool-ng/after-outcomes.png",
-        caption: "“What schools achieve with eSchool.ng” — outcome-focused benefits section introduced in the redesign.",
+        caption: "“What schools achieve with eSchool.ng” - outcome-focused benefits section introduced in the redesign.",
       },
       {
         src: "/case-studies/eschool-ng/after-product-interface.png",
@@ -204,7 +204,7 @@ export const caseStudies = [
       },
       {
         src: "/case-studies/eschool-ng/after-faq.png",
-        caption: "New FAQ section added to answer common platform, access and pricing questions — previously missing from the site.",
+        caption: "New FAQ section added to answer common platform, access and pricing questions - previously missing from the site.",
       },
     ],
     links: {

@@ -22,7 +22,7 @@ export async function ingestPortfolioKnowledge(
 
     if (dimensionMismatch) {
       console.warn(
-        `[portfolio-rag] Index dimension ${stats.dimension} != ${EMBEDDING_DIMENSION} — recreating index for ${EMBEDDING_MODEL}`,
+        `[portfolio-rag] Index dimension ${stats.dimension} != ${EMBEDDING_DIMENSION} - recreating index for ${EMBEDDING_MODEL}`,
       );
       await vectorStore.deleteIndex({ indexName: PORTFOLIO_INDEX });
     } else if (!force && stats.count >= chunks.length) {

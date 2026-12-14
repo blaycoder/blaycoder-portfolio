@@ -40,7 +40,7 @@ const CaseStudyPage = () => {
   useEffect(() => {
     window.scrollTo(0, 0);
     if (study) {
-      document.title = `${study.title} Case Study — ${study.tagline}`;
+      document.title = `${study.title} Case Study - ${study.tagline}`;
     }
   }, [study]);
 
@@ -108,7 +108,7 @@ const CaseStudyPage = () => {
           {study.challenge.map((item) => (
             <li key={item} className="flex gap-2 text-left text-black/85">
               <span aria-hidden="true" className="font-extrabold text-black">
-                –
+                -
               </span>
               <span>{item}</span>
             </li>
@@ -283,7 +283,7 @@ const CaseStudyPage = () => {
                 Also from AKI Solutions Ltd.
               </p>
               <h3 className="mt-1 text-xl font-extrabold text-black">
-                {otherStudy.title} — {otherStudy.tagline}
+                {otherStudy.title} - {otherStudy.tagline}
               </h3>
             </div>
             <BrutalButton to={`/case-studies/${otherStudy.slug}`} variant="primary">
