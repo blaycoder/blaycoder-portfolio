@@ -33,8 +33,8 @@ const BeforeAfterPair = ({ pair }) => (
       {pair.label}
     </h4>
     <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
-      <Shot src={pair.before} label="Before" alt={`${pair.label} — before redesign`} />
-      <Shot src={pair.after} label="After" alt={`${pair.label} — after redesign`} />
+      <Shot src={pair.before} label="Before" alt={`${pair.label} - before redesign`} />
+      <Shot src={pair.after} label="After" alt={`${pair.label} - after redesign`} />
     </div>
     {pair.note && (
       <p className="mt-4 text-left text-sm leading-relaxed text-black/70">

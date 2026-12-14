@@ -68,7 +68,7 @@ export const mastra = new Mastra({
 void ingestPortfolioKnowledge(libSqlVector)
   .then((result) => {
     console.info(
-      `[portfolio-rag] ${result.ingested ? "Ingested" : "Skipped"} — ${result.count} chunks`,
+      `[portfolio-rag] ${result.ingested ? "Ingested" : "Skipped"} - ${result.count} chunks`,
     );
   })
   .catch((error) => {

@@ -134,7 +134,7 @@ const ExitIntentModal = () => {
           id="exit-intent-title"
           className="pr-10 text-xl font-extrabold text-black sm:text-2xl"
         >
-          Before you go—let&apos;s connect?
+          Before you go - let&apos;s connect?
         </h2>
         <p className="mt-3 text-sm leading-relaxed text-black/90 sm:text-base">
           I&apos;d love to hear from you. Reach out via email or connect on

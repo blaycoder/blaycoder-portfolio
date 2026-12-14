@@ -19,7 +19,7 @@ const HomePage = () => {
 
   useEffect(() => {
     document.title =
-      "Ayomide — Frontend Engineer building products that solve real problems";
+      "Ayomide - Frontend Engineer building products that solve real problems";
   }, []);
 
   return (

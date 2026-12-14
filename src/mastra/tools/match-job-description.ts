@@ -138,7 +138,7 @@ export const matchJobDescription = createTool({
     const pitchParts = [
       `Ayomide is a frontend engineer with hands-on experience in ${skillHits.slice(0, 4).join(", ") || "React, TypeScript, and modern web stacks"}.`,
       topProjects.length
-        ? `Strong fit through ${topProjects.map((p) => p.name).join(", ")} — ${topProjects[0]?.reason.toLowerCase()}.`
+        ? `Strong fit through ${topProjects.map((p) => p.name).join(", ")} - ${topProjects[0]?.reason.toLowerCase()}.`
         : "Relevant project experience across SaaS, WordPress, and open-source tooling.",
       topExperience
         ? `Currently/recently ${topExperience.role} at ${topExperience.company}, aligning with the role's delivery expectations.`

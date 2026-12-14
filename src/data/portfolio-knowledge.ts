@@ -39,7 +39,7 @@ export const about = {
   name: "Ayomide",
   role: "Frontend Engineer building products that solve real problems",
   description:
-    "I design and build fast, accessible web applications with React and Next.js — turning complex requirements into interfaces that are performant, usable, and engineered to last.",
+    "I design and build fast, accessible web applications with React and Next.js - turning complex requirements into interfaces that are performant, usable, and engineered to last.",
   resume:
     "https://drive.google.com/file/d/1wgB_wQ3JZm3Z2AGMRVkunTXfw43Hbgla/view?usp=sharing",
   social: {
@@ -74,7 +74,7 @@ export const capabilities = [
   {
     title: "Frontend Engineering",
     description:
-      "Building responsive, accessible interfaces with React, Next.js, TypeScript, and Vue.js — from component architecture through to production deployment.",
+      "Building responsive, accessible interfaces with React, Next.js, TypeScript, and Vue.js - from component architecture through to production deployment.",
   },
   {
     title: "Product Development",
@@ -84,7 +84,7 @@ export const capabilities = [
   {
     title: "Performance & UX",
     description:
-      "Optimizing load times, interactions, and usability so products feel fast and are easy to use — not just designed to look good.",
+      "Optimizing load times, interactions, and usability so products feel fast and are easy to use - not just designed to look good.",
   },
   {
     title: "Security & AI",
@@ -104,7 +104,7 @@ export const aboutSection = {
 export const projects: Project[] = [
   {
     id: "eschool-ng",
-    name: "eSchool.ng — School Management Platform",
+    name: "eSchool.ng - School Management Platform",
     featured: true,
     shortDescription:
       "Contributed to the redesign and UX of a customizable school management platform, plus backend work on the demo request flow.",
@@ -124,10 +124,10 @@ export const projects: Project[] = [
   },
   {
     id: "aki-solutions",
-    name: "AKI Solutions — Corporate Website Redesign & Digital Transformation",
+    name: "AKI Solutions - Corporate Website Redesign & Digital Transformation",
     featured: true,
     shortDescription:
-      "Contributed to the corporate website redesign & digital transformation for UK and Nigeria — migrated the legacy stack to React.js, Bootstrap, and Framer Motion.",
+      "Contributed to the corporate website redesign & digital transformation for UK and Nigeria - migrated the legacy stack to React.js, Bootstrap, and Framer Motion.",
     description:
       "Contributed to the redesign and modernization of the AKI Solutions corporate website, improving visual presentation, service communication and project storytelling. Migrated the tech stack from HTML, CSS, JavaScript, and PHP to React.js, Bootstrap, and Framer Motion.",
     credit: "Professional Work · AKI Solutions Ltd.",
@@ -143,7 +143,7 @@ export const projects: Project[] = [
     name: "Sentinel",
     featured: true,
     shortDescription:
-      "Open-source static analysis CLI built in TypeScript — uses AST parsing to catch API contract mismatches and missing error handling before deployment. 900+ downloads across its published npm packages.",
+      "Open-source static analysis CLI built in TypeScript - uses AST parsing to catch API contract mismatches and missing error handling before deployment. 900+ downloads across its published npm packages.",
     description:
       "Built Sentinel, an open-source static analysis CLI that parses source code into an AST to catch API contract mismatches and unhandled error paths before they reach production. Built entirely in TypeScript as an npm workspaces monorepo, MIT licensed with minimal runtime dependencies, and published as two npm packages, @sentinel-scan/core and @sentinel-scan/cli, which have combined for 900+ downloads.",
     credit: "Open Source · Personal Project",
@@ -159,7 +159,7 @@ export const projects: Project[] = [
     name: "ScamDetect",
     featured: true,
     shortDescription:
-      "Multilingual AI-powered scam and phishing detector for SMS, email, WhatsApp, and URLs — real-time SAFE/SUSPICIOUS/PHISHING classification with threat intelligence and screenshot OCR.",
+      "Multilingual AI-powered scam and phishing detector for SMS, email, WhatsApp, and URLs - real-time SAFE/SUSPICIOUS/PHISHING classification with threat intelligence and screenshot OCR.",
     description:
       "Built ScamDetect, a free multilingual platform that analyzes suspicious messages and URLs for phishing and scam indicators. Features Llama3-powered AI classification, VirusTotal and PhishTank URL checks, screenshot OCR text extraction, indigenous-language UI translation via Lingo.dev, and optional user dashboards for scan history.",
     credit: "Personal Project",
@@ -172,7 +172,7 @@ export const projects: Project[] = [
     name: "SpaceHQ",
     featured: false,
     shortDescription:
-      "Production React.js SaaS for a UK co-working and virtual address provider — signup and plan-selection flows with Stripe Checkout, customer and admin dashboards, subscription management.",
+      "Production React.js SaaS for a UK co-working and virtual address provider - signup and plan-selection flows with Stripe Checkout, customer and admin dashboards, subscription management.",
     description:
       "Built a production React.js SaaS platform for SpaceHQ Ltd, a UK co-working and virtual address provider. Implemented signup and plan-selection flows with Stripe Checkout, customer and admin dashboards, and subscription management using TanStack Query, Zustand, Stripe, and Framer Motion. Applied security patterns including safeUser whitelisting and idempotency keys on payment flows.",
     stack: ["React.js", "TanStack Query", "Zustand", "Stripe", "Framer Motion"],
@@ -183,7 +183,7 @@ export const projects: Project[] = [
     name: "Saabis Beauty",
     featured: false,
     shortDescription:
-      "WordPress hair salon site with a custom-built Booking Pro plugin — Stripe + Paystack checkout, deposit and fee logic, PHP 8.2 compatible.",
+      "WordPress hair salon site with a custom-built Booking Pro plugin - Stripe + Paystack checkout, deposit and fee logic, PHP 8.2 compatible.",
     description:
       "Developed saabisbeauty.co.uk, a WordPress hair salon website featuring a custom-built Booking Pro plugin with Stripe and Paystack checkout, deposit and fee logic, built on PHP 8.2.",
     stack: ["WordPress", "PHP 8.2", "Stripe", "Paystack"],
@@ -280,12 +280,12 @@ export const skills = [
 export const experience: Experience[] = [
   {
     id: "ak-infotech-lead",
-    period: "December 2022 – Present",
+    period: "December 2022 - Present",
     role: "Frontend Developer (Team Lead)",
     company: "AK Infotech Solutions Ltd",
     location: "Ikeja, Lagos State",
     description:
-      "Leading frontend delivery across 15+ responsive websites and internal management software — improving adoption by 25% while hardening WordPress security and mentoring the team.",
+      "Leading frontend delivery across 15+ responsive websites and internal management software - improving adoption by 25% while hardening WordPress security and mentoring the team.",
     summary: [
       "Built, maintained, and enhanced over 15 responsive websites across desktop, tablet, and mobile.",
       "Enhanced existing management software, improving usability and increasing adoption by 25%.",
@@ -300,7 +300,7 @@ export const experience: Experience[] = [
   },
   {
     id: "hack-for-la",
-    period: "August 2023 – Present",
+    period: "August 2023 - Present",
     role: "Open Source Contributor",
     company: "Hack for LA",
     location: "United States",
@@ -314,7 +314,7 @@ export const experience: Experience[] = [
   },
   {
     id: "harris-consult",
-    period: "November 2024 – December 2025",
+    period: "November 2024 - December 2025",
     role: "Junior Mobile App Developer (Remote)",
     company: "Harris Consult",
     location: "Lagos State, Nigeria",
@@ -322,7 +322,7 @@ export const experience: Experience[] = [
       "Integrated 10+ REST APIs into a mobile application lifecycle, reducing load time by 20%.",
     summary: [
       "Integrated 10+ REST APIs with backend systems, reducing app load time by 20%.",
-      "Contributed to the full lifecycle of a mobile application — design, implementation, and optimization.",
+      "Contributed to the full lifecycle of a mobile application - design, implementation, and optimization.",
     ],
     details: [
       "Contributed to WordPress website customization.",
@@ -332,7 +332,7 @@ export const experience: Experience[] = [
   },
   {
     id: "revize",
-    period: "October 2023 – December 2023",
+    period: "October 2023 - December 2023",
     role: "Frontend Developer (Remote)",
     company: "Revize",
     location: "United States",
@@ -347,7 +347,7 @@ export const experience: Experience[] = [
   },
   {
     id: "ak-infotech-intern",
-    period: "September 2021 – October 2022",
+    period: "September 2021 - October 2022",
     role: "Web Developer Intern",
     company: "AK Infotech Solutions Ltd",
     location: "Ikeja, Lagos State",
@@ -366,7 +366,7 @@ export const faq: FaqItem[] = [
   {
     question: "What roles are you interested in?",
     answer:
-      "Frontend engineering roles — especially product-focused teams building React/Next.js apps, design systems, or SaaS dashboards. Also open to freelance and contract work on WordPress and UI-heavy projects.",
+      "Frontend engineering roles - especially product-focused teams building React/Next.js apps, design systems, or SaaS dashboards. Also open to freelance and contract work on WordPress and UI-heavy projects.",
   },
   {
     question: "How do you approach problem-solving?",
@@ -407,7 +407,7 @@ export function buildKnowledgeChunks(): KnowledgeChunk[] {
       id: "about",
       type: "about",
       title: "About Ayomide",
-      text: `${about.name} — ${about.role}. ${about.description} ${positioning} ${aboutSection.paragraphs.join(" ")} Core strengths: ${loadout.join(", ")}. Resume: ${about.resume}`,
+      text: `${about.name} - ${about.role}. ${about.description} ${positioning} ${aboutSection.paragraphs.join(" ")} Core strengths: ${loadout.join(", ")}. Resume: ${about.resume}`,
       metadata: { type: "about" },
     },
     {

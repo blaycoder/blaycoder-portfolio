@@ -6,7 +6,7 @@ const CompanionStatus = ({ error, onRetry }) => {
 
   return (
     <div className="rounded-2xl border-[3px] border-black bg-brutal-red px-4 py-3 text-sm font-bold text-white shadow-[4px_4px_0_#000]">
-      <p>Companion offline — is the Mastra server running?</p>
+      <p>Companion offline - is the Mastra server running?</p>
       {onRetry && (
         <BrutalButton
           variant="default"
